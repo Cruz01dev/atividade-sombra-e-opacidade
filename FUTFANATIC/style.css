@@ -1,0 +1,221 @@
+body {
+background: linear-gradient(to bottom, #0b6623, #0a4f1b);
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 0;
+}
+
+/* MENU */
+
+nav {
+background-color: #111;
+padding: 18px;
+box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 8px;
+padding: 12px 20px;
+background-color: #222;
+border-radius: 10px;
+transition: 0.3s;
+font-weight: bold;
+display: inline-block;
+}
+
+nav a:hover {
+background-color: #00ff88;
+color: black;
+transform: translateY(-2px);
+}
+
+/* CABEÇALHO */
+
+header {
+padding: 25px;
+}
+
+h1 {
+color: #00ff88;
+font-size: 48px;
+margin-bottom: 10px;
+text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+h2 {
+color: #0b6623;
+}
+
+.subtitulo {
+color: white;
+font-size: 20px;
+}
+
+/* CONTAINERS */
+
+.container {
+background-color: white;
+width: 700px;
+max-width: 90%;
+margin: 25px auto;
+padding: 25px;
+border-radius: 15px;
+box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+/* TEXTOS */
+
+p {
+line-height: 1.6;
+color: #333;
+}
+
+/* LISTAS */
+
+ul,
+ol {
+text-align: left;
+display: inline-block;
+}
+
+li {
+margin: 10px 0;
+}
+
+/* FORMULÁRIO */
+
+.contato-box {
+width: 500px;
+max-width: 90%;
+}
+
+.texto-formulario {
+color: #666;
+margin-bottom: 20px;
+}
+
+form {
+display: flex;
+flex-direction: column;
+text-align: left;
+}
+
+form label {
+margin-top: 12px;
+font-weight: bold;
+}
+
+form input,
+form textarea {
+margin-top: 5px;
+padding: 12px;
+border-radius: 8px;
+border: 1px solid #ccc;
+font-size: 14px;
+}
+
+textarea {
+resize: vertical;
+}
+
+.radio-group {
+margin-top: 10px;
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.preferencia {
+margin-top: 15px;
+font-weight: bold;
+}
+
+.checkbox {
+margin-top: 15px;
+}
+
+button {
+margin-top: 20px;
+padding: 12px;
+border: none;
+border-radius: 10px;
+background-color: #00ff88;
+color: black;
+font-weight: bold;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+transform: scale(1.05);
+}
+
+/* VÍDEO */
+
+video {
+width: 100%;
+border-radius: 12px;
+margin-top: 15px;
+box-shadow: 0px 4px 12px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+```
+h1 {
+    font-size: 32px;
+}
+
+.subtitulo {
+    font-size: 16px;
+}
+
+nav a {
+    display: block;
+    margin: 8px auto;
+    width: 80%;
+}
+
+.container {
+    width: 90%;
+}
+```
+
+}
+/* OPACIDADE */
+
+header {
+    background-color: rgba(0, 0, 0, 0.25);
+    opacity: 0.95;
+}
+
+/* CARDS COM MAIS SOMBRA */
+
+.container {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* EFEITO DE OPACIDADE NAS IMAGENS E VÍDEO */
+
+video {
+    opacity: 0.9;
+    transition: 0.3s;
+}
+
+video:hover {
+    opacity: 1;
+}
+
+/* BOTÕES */
+
+button {
+    box-shadow: 0 4px 12px rgba(0,255,136,0.5);
+}
+
+button:hover {
+    opacity: 0.85;
+}
